@@ -1,0 +1,23 @@
+[
+    {
+      "question": "哪些员工提到了项目或工作中使用或开发了智能体相关技术？",
+      "question_type": "对比性查询",
+      "answer_list": [
+  
+      ]
+    },
+    {
+      "question": "哪些员工提到了项目交付或实施过程中遇到的困难或难点？",
+      "question_type": "多跳推理查询",
+      "answer_list": [
+  
+      ]
+    },
+    {
+      "question": "哪些员工提到了会议助手相关的开发、使用或改进工作？",
+      "question_type": "对比性查询",
+      "answer_list": [
+  
+      ]
+    }
+  ]

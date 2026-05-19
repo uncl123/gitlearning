@@ -1,0 +1,8 @@
+torch>=2.3
+transformers>=4.44
+accelerate>=0.30
+pydantic>=2.5
+numpy>=1.24
+rank-bm25>=0.2.2
+jieba>=0.42
+modelscope>=1.15    # 可选：HF 连不上时用它下载模型
