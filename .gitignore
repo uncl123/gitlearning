@@ -1,5 +1,6 @@
 # OS
 .DS_Store
+Thumbs.db
 
 # Virtual environments
 .venv/
@@ -8,7 +9,13 @@ venv/
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
 
 # Environment variables
 .env
 .env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
